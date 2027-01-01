@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Dein Auftritt</title>
+<meta name="description" content="Kostenloses Sprechtraining auf Deutsch: jeden Tag eine kurze Übung, eine kleine Mutprobe und zwei Minuten Reflexion.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16060d">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self' 'unsafe-inline';font-src 'self';img-src 'self' data:;media-src 'self' blob:;connect-src 'self';manifest-src 'self';base-uri 'none';form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css"></head><body>
+
+<main id="heute">
+  <div id="home">
+    <header class="hi"><div class="wrap"><h1 id="hiT"></h1><ol id="wk" aria-label="Diese Woche"></ol></div></header>
+    <section id="hero"><div class="wrap"><div class="velvet" aria-hidden="true"><svg viewBox="0 0 100 110" aria-hidden="true"><path d="M50 74v36" stroke="#f6e9e6" stroke-width="5"/><rect x="31" y="6" width="38" height="68" rx="19" fill="#fffaf5"/><rect x="35" y="10" width="30" height="60" rx="15" fill="#3a1522"/><path d="M41 18v44M47 13v54M53 13v54M59 18v44" stroke="#e9d6d3" stroke-width="2.400" stroke-linecap="round"/><rect x="29" y="34" width="42" height="9" rx="3" fill="#fffaf5"/><circle cx="50" cy="38.500" r="3" fill="#d3183f"/></svg></div><div class="hb" id="hb"></div><ol class="steps" id="trio"></ol></div></section>
+    <div id="open"></div>
+    <section class="bare"><div class="wrap duo"><a href="#gespraech"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4zM9 10.500h6"/></svg><span>Gespräch üben</span></a><button data-a="sos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg><span>Gleich wichtig? Soforthilfe</span></button></div></section>
+    <section><div class="wrap more">
+      <details id="intro"><summary>So funktioniert die App</summary><div>
+        <video id="film" src="film.mp4" poster="poster.jpg" controls playsinline preload="metadata" width="1080" height="1920" aria-label="Erklärvideo zur App, mit Untertiteln"></video>
+        <p class="small" id="filmT">Knapp eine Minute, mit Ton und Untertiteln. Die Stimme ist computergeneriert.</p>
+        <button class="btn" id="introX">Gesehen, zuklappen</button></div></details>
+      <a class="go" href="#programm">Alle 28 Übungen</a>
+      <details id="setD"><summary id="setT"></summary><div>
+        <label class="f">Wo willst du sicherer werden?<select id="ort"></select></label>
+        <label class="f">Was steht dir dort im Weg?<select id="huerde"></select></label></div></details>
+      <details id="bad"><summary>Heute lief es schlecht?</summary><div>
+        <p>Eine Minute Selbstmitgefühl, nach Kristin Neff:</p>
+        <ol><li>Benenne es: „Das war gerade unangenehm.“</li><li>Ordne es ein: „Das geht anderen auch so.“</li><li>Leg eine Hand auf die Brust und sag dir, was du einem guten Freund sagen würdest.</li></ol></div></details>
+    </div></section>
+    <section class="bare"><div class="wrap"><p class="small" id="stat" role="status"></p></div></section>
+  </div>
+  <div id="flow" tabindex="-1" hidden>
+    <div id="bar"><div><button class="x" data-a="close" aria-label="Schließen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div id="pg" role="progressbar" aria-label="Fortschritt" aria-valuemin="0" aria-valuemax="100"><i></i></div><span id="pgT"></span></div></div>
+    <div id="speakS"><div id="fold">
+      <div id="val"><p id="kick"></p><h1 id="ttl">Dein Auftritt</h1></div>
+      <section id="taskS" class="bare"><div class="wrap" id="speak"></div></section>
+      <header id="stage">
+    <svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <defs>
+      <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0d8" stop-opacity=".62"/><stop offset="1" stop-color="#ffd2b8" stop-opacity=".1"/></linearGradient>
+      <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e1a20"/><stop offset=".35" stop-color="#3a0d15"/><stop offset="1" stop-color="#14050b"/></linearGradient>
+      <radialGradient id="po"><stop offset="0" stop-color="#ffe9cf"/><stop offset=".55" stop-color="#ffc6a0" stop-opacity=".75"/><stop offset="1" stop-color="#ff9f86" stop-opacity="0"/></radialGradient>
+      <linearGradient id="ch" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5c4a55"/><stop offset=".16" stop-color="#fffaf5"/><stop offset=".34" stop-color="#b6a3aa"/><stop offset=".55" stop-color="#f6e9e6"/><stop offset=".78" stop-color="#8a747e"/><stop offset=".92" stop-color="#e5cfcf"/><stop offset="1" stop-color="#4a3742"/></linearGradient>
+      <linearGradient id="in" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b2634"/><stop offset="1" stop-color="#12040a"/></linearGradient>
+      <filter id="bl" x="-30%" y="-10%" width="160%" height="120%"><feGaussianBlur stdDeviation="9"/></filter></defs>
+      <path d="M-900 372H1300V520H-900Z" fill="url(#fl)"/><path d="M-900 372H1300" stroke="#ff9d8a" stroke-opacity=".28"/>
+      <path d="M182 -60H218L322 402H78Z" fill="url(#lg)" filter="url(#bl)"/>
+      <ellipse id="halo" cx="200" cy="400" rx="150" ry="27" fill="url(#po)"/>
+      <g class="dust" fill="#ffe9cf"><circle cx="150" cy="210" r="1.6"/><circle cx="236" cy="180" r="1.2"/><circle cx="252" cy="268" r="2"/><circle cx="137" cy="300" r="1.3"/><circle cx="171" cy="150" r="1"/><circle cx="268" cy="330" r="1.5"/><circle cx="120" cy="345" r="1.8"/><circle cx="226" cy="120" r="1.4"/></g>
+      <ellipse cx="200" cy="403" rx="50" ry="8" fill="#3a0d15" opacity=".7"/>
+      <path d="M196.500 262H203.500V396H196.500Z" fill="url(#ch)"/>
+      <path d="M158 401c2-7 24-10 42-10s40 3 42 10c0 5-84 5-84 0Z" fill="url(#ch)"/>
+      <path d="M190 250h20l-3 22h-14Z" fill="url(#ch)"/><rect x="184" y="242" width="32" height="12" rx="5" fill="url(#ch)"/>
+      <path d="M160 168c0-28 16-44 40-44s40 16 40 44v36c0 27-16 42-40 42s-40-15-40-42Z" fill="url(#ch)"/>
+      <path d="M167 168c0-24 13-37 33-37s33 13 33 37v36c0 23-13 35-33 35s-33-12-33-35Z" fill="url(#in)"/>
+      <path d="M176 142v88M184 135v101M192 132v107M208 132v107M216 135v101M224 142v88" stroke="url(#ch)" stroke-width="4" stroke-linecap="round"/><path d="M176 142v88M184 135v101M192 132v107M208 132v107M216 135v101M224 142v88" stroke="#e9d6d3" stroke-width="2.600" stroke-linecap="round"/>
+      <rect x="157" y="176" width="86" height="17" rx="5" fill="url(#ch)"/><rect x="157" y="176" width="86" height="17" rx="5" fill="none" stroke="#3a2530" stroke-opacity=".5"/><rect x="194" y="124" width="12" height="122" rx="5" fill="url(#ch)"/><circle cx="200" cy="184.500" r="5" fill="#d3183f"/>
+      <path d="M170 150c3-12 11-19 22-20" stroke="#fff" stroke-width="2.500" stroke-linecap="round" fill="none" opacity=".8"/>
+    </svg>
+    <div class="cur l"></div><div class="cur r"></div>
+    <div id="wave" aria-hidden="true"></div><div id="ctl"><div id="time" role="timer" hidden>0:00</div><button id="rec">Aufnahme starten</button></div>
+      </header></div>
+      <section id="xtraS"><div class="wrap more" id="xtra"></div></section></div>
+    <section id="mutS" class="bare"><div class="wrap" id="mut"></div></section>
+    <section id="reflS" class="bare"><div class="wrap" id="refl"></div></section>
+    <section id="doneS" class="bare"><div class="wrap big" id="done"></div></section>
+  </div>
+</main>
+
+<main id="gespraech" hidden></main>
+<main id="termin" hidden></main>
+
+<main id="verlauf" hidden>
+  <header class="vor"><div class="wrap"><h1>Dein Verlauf</h1><p id="insight"></p></div></header>
+  <section><div class="wrap"><dl class="facts" id="sum"></dl><svg id="chart" role="img" aria-label="Verlauf: gefühlte und gehörte Sicherheit"></svg></div></section>
+  <section><div class="wrap" id="bew"></div></section>
+  <section hidden><div class="wrap" id="rueck"></div></section>
+  <section><div class="wrap" id="clips"></div></section>
+  <section><div class="wrap"><h2>Deine Trainingstage</h2><ul class="list" id="log"></ul></div></section>
+  <section><div class="wrap more"><details id="dat"><summary>Daten kopieren oder löschen</summary><div>
+    <button class="btn" id="copy">Alles als Text kopieren</button><button class="btn" id="wipe">Alles löschen</button><p class="small" id="copyS" role="status"></p></div></details></div></section>
+</main>
+
+<main id="programm" hidden>
+  <header class="vor"><div class="wrap"><a class="back" href="#heute"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>Heute</a><h1>Alle 28 Übungen</h1><p>Tippe eine Übung an, um sie zusätzlich zu machen. Lässt du einen Tag aus, geht es an derselben Stelle weiter.</p></div></header>
+  <section class="bare"><div class="wrap"><div id="weeks"></div></div></section>
+  <section><div class="wrap"><h2>Die zehn Bücher dahinter</h2><ul class="list" id="books"></ul>
+  <p class="small">Die Übungen sind in eigenen Worten nach Zusammenfassungen und Hintergrundwissen formuliert, nicht aus den Volltexten übernommen.</p>
+  <p class="small">Das ist ein Training und keine Therapie. Wenn Angst vor Menschen oder vorm Sprechen deinen Alltag stark einschränkt, sprich mit deiner Hausarztpraxis oder einer Psychotherapeutin oder einem Psychotherapeuten.</p></div></section>
+</main>
+
+<nav aria-label="Bereiche"><div><a href="#heute"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Heute</a><a href="#gespraech"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4zM9 10.5h6"/></svg>Gespräch</a><a href="#termin"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Termin</a><a href="#verlauf"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19l5-6 4 3 7-9M15 7h5v5"/></svg>Verlauf</a></div></nav>
+<dialog id="sos" aria-labelledby="sosH"><div><h2 id="sosH">Soforthilfe</h2><div id="sosB" style="display:grid"></div><div class="row" style="justify-content:center"><button class="pri" id="sosN">Weiter</button><button class="btn" id="sosX">Schließen</button></div></div></dialog>
+
+<script src="app.js"></script></body></html>
